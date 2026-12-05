@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(image/Futuristic\ Mountain\ Lake\ at\ Dusk.png);
+    min-height: 100vh;
+    background-size: cover;
+    background-repeat:no-repeat ;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+div{
+    width: 380px;
+    min: width 90%; 
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    border: 2px solid transparent;
+    border-radius: 15px;
+    text-align: center;
+     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+     color: white;
+     height: 350px;
+
+
+}
+span{
+    color: rgb(66, 66, 241);
+}
+h1{
+    margin-bottom: 20px;
+    text-shadow: 0 5px 10px black;
+    text-transform: capitalize;
+    
+}
+p{
+    color: bisque;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+
+    
+}
+h4{
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    color: antiquewhite;
+    text-transform: capitalize;
+
+}
+
+input{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid blue;
+
+}
+button{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 10px;
+    background-color: blue;
+    color: white;
+    transition: 0.3s;
+  
+
+}
+button:hover{
+    transform: translateY(-3px);
+
+}
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    div {
+        width: 100%;
+        max-width: 380px;
+        height: auto;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h4 {
+        font-size: 14px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    input {
+        padding: 12px;
+    }
+
+    button {
+        padding: 12px;
+    }
+}

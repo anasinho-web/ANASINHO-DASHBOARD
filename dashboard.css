@@ -1,0 +1,184 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    display: flex;
+    background: #f1f5f9;
+    color: #14213d; 
+    min-height: 100vh;
+    
+
+}
+aside{
+    background-color: #14213d;
+    width: 240px;
+    color: white;
+    padding: 30px 20px;
+
+}
+aside span{
+    color: blue;
+
+}
+nav ul{
+    list-style: none;
+
+}
+nav ul li{
+    margin-bottom: 15px;
+
+}
+nav ul li a{
+     display: block;
+    text-decoration: none;
+    color: white;
+    padding: 15px ;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 20px;
+
+}
+a:hover{
+    background-color: blue;
+}
+aside h1{
+    margin-bottom: 30px;
+    text-shadow: 0 5px 10px black;
+
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+
+}
+main{
+    flex: 1;
+    width: 0;
+    padding: 30px;
+}
+.profile{
+    background-color: greenyellow;
+    padding: 10px;
+    border-radius: 50%;
+
+}
+.sec1{
+    background: linear-gradient(135deg,white,blue);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+
+    
+
+}
+.sec2{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 30px;
+    padding: 10px;
+     border-bottom: 1px solid #ddd;
+
+}
+.sec2 div{
+    background-color: white;
+    width: 50%;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px black;
+}
+.sec2 p{
+    text-transform: capitalize;
+    margin-bottom: 5px;
+
+}
+.sec2  h2{
+    color: blue;
+
+}
+.sec3 {
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 15px;
+
+}
+.sec3 div{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    border-bottom:  1px solid gray;
+    align-items: center;
+    text-transform: capitalize;
+    
+}
+.ss{
+    color: green;
+
+}
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+        text-align: center;
+        padding: 20px;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav ul li {
+        margin-bottom: 0;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    main {
+        width: 100%;
+        padding: 15px;
+    }
+
+    header {
+        gap: 10px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    .sec1 {
+        padding: 15px;
+    }
+
+    .sec2 {
+        flex-direction: column;
+    }
+
+    .sec2 div {
+        width: 100%;
+    }
+
+    .sec3 {
+        padding: 15px;
+    }
+
+    .sec3 div {
+        font-size: 14px;
+        gap: 10px;
+    }
+}
